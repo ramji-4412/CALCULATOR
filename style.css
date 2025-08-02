@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-image: url("https://media.istockphoto.com/id/179321269/photo/universe-of-numbers.jpg?s=2048x2048&w=is&k=20&c=W4qbTYj0K01bLyR1v5e904cLTkxfmbBPJ03FGkoFM-Y=");
+}
+
+body::before{
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: -1;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+main{
+    margin: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.calculator{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.319), grey, lightgrey, black);
+    width: 80vh;
+    border-radius: 20px;
+}
+
+.display {
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+  text-align: right;
+  background-color: #f0f0f0;
+  width: 545px;
+  height: 100px;
+  border: 2px solid black;
+  border-radius: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+#expression {
+  color: #555;
+  font-size: 2.5rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#result {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #0b2239;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.buttons{
+    display: grid;
+    justify-content: center;
+    grid: repeat(5,90px) / repeat(5,100px);
+    gap: 20px;
+    border-radius: 20%;
+}
+
+.button{
+    border-radius: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.button:hover{
+    background-color: skyblue;
+    scale: 1.05;
+    transition: 0.2s;
+    border: 2px solid #1565c0;
+    box-shadow: 0 10px 5px rgba(0,0,0,0.2);
+}
+
+#enter{
+    grid-column: span 2;
+    background-color: rgba(0, 0, 0, 0.56);
+    color: white;
+}
+
+footer{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1.2em;
+    color: white;
+    background-color: #0b2239;
+    height: 35px;
+    text-align: center;;
+}
